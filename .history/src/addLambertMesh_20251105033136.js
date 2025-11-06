@@ -1,0 +1,10 @@
+import * as THREE from 'three'
+export const addLambertMesh = () => {
+	const geometry = new THREE.BoxGeometry(1, 1, 1)
+	const material = new THREE.MeshLambertMaterial({
+		color: 0x77aaff, // soft blue
+		emissive: 0x223355, // subtle self-lighting
+		emissiveIntensity: 0.3,
+		flatShading: true,
+	})
+}
